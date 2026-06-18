@@ -1,0 +1,17 @@
+{
+  "name": "workshop-manager",
+  "version": "1.0.0",
+  "description": "Blacksmith Workshop Manager - Track work orders, customers, and monthly revenue",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8000"
+  },
+  "keywords": [
+    "workshop",
+    "blacksmith",
+    "work-orders",
+    "revenue"
+  ],
+  "author": "",
+  "license": "MIT"
+}
